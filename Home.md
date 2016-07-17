@@ -9,7 +9,7 @@ LPgenerator - это ведущая SaaS платформа в отрасли с
 
 ## Работа у нас
 
-Основной стек технологий — это Python/Django/Tornado, Go, MySQL/PostgreSQL/Redis для backend'а и JavaScript, Ember, RedPilule, jQuery для frontend'а. Проекты ведутся в Redmine с использованием методологий Scrum.
+Основной стек технологий — это Python/Django/Tornado, Go, MySQL/PostgreSQL/Redis для backend'а и JavaScript/Ember/RedPilule/jQuery для frontend'а. Проекты ведутся в Redmine с использованием методологий Scrum.
 
 Мы проявляем и поддерживаем интерес к использованию новых технологий, разрабатываем [open-source](https://github.com/LPgenerator) проекты и участвуем в них.
 
