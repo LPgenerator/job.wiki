@@ -23,19 +23,19 @@
 
 ### Требования
 * Опыт работы с аналогичным функционалом от 3-х лет;
-* Знание GNU/Linux;
+* Знание GNU/Linux - уровень ГУРУ!;
 * Протоколы TCP/IP, DHCP, VPN, HTTP, SSL/TSL, DNS, SMTP, POP, IMAP, SNMP;
-* Знание протокола BGP;
-* Опыт программирования более 2х лет (C/Go/Bash/Python/Perl/Lua);
+* Опыт программирования более 2-х лет (C/Go/Bash/Python/Perl/Lua);
+* Умение пользоваться firewall'ами: iptables, pf/ipfw.
 * Почтовые сервера (Exim/Dovecot/Postfix);
 * Опыт работы с nfs/cifs;
 * Cоздание rpm/deb-пакетов;
 * Сопровождение локальных репозиториев;
-* Базовое знание и умение работы с фреймворком Django;
+* Базовое знание и умение работать с фреймворком Django;
 * Экспертный уровень знания и администрирование БД (MySQL/PostgreSQL/Vertica/ClickHouse/MongoDB/Redis/Elastic/Sphinx - репликация, резервное копирование, высокие нагрузки, тонкий тюнинг);
-* Уверенное понимание работы сетевых протоколов: TCP/UDP, VLAN, маршрутизация;
+* Уверенное понимание работы сетевых протоколов: TCP/UDP, VLAN, маршрутизация, понимание модели ОСИ;
 * OVZ/LXC/Docker/KVM/Proxmox;
-* LVM/OverlaysFS/Zfs
+* LVM/OverlaysFS/Zfs;
 * ОС: CentOS/Debian/Ubuntu;
 * IPSec/OpenVPN/GRE;
 * Знание Git/Svn/Mercurial;
